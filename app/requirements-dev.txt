@@ -40,7 +40,7 @@ h11==0.16.0
     #   httpcore
 httpcore==1.0.9
     # via httpx
-httpx==0.28.1
+httpx==0.29.0
     # via -r requirements-dev.in
 idna==3.20
     # via
@@ -50,7 +50,7 @@ idna==3.20
     #   requests
 iniconfig==2.3.1
     # via pytest
-librt==0.16.0
+librt==0.17.0
     # via mypy
 license-expression==30.4.4
     # via cyclonedx-python-lib
@@ -60,10 +60,12 @@ mdurl==0.1.2
     # via markdown-it-py
 msgpack==1.2.4
     # via cachecontrol
-mypy==2.4.1
+mypy==2.5.0
     # via -r requirements-dev.in
-mypy-extensions==1.1.0
-    # via mypy
+mypy-extensions==1.2.0
+    # via
+    #   librt
+    #   mypy
 packageurl-python==0.17.6
     # via cyclonedx-python-lib
 packaging==26.3
@@ -107,7 +109,7 @@ requests==2.34.2
     #   pip-audit
 rich==15.0.0
     # via pip-audit
-ruff==0.17.3
+ruff==0.17.8
     # via -r requirements-dev.in
 sortedcontainers==2.4.0
     # via cyclonedx-python-lib
@@ -119,6 +121,7 @@ typing-extensions==4.16.0
     # via
     #   -c requirements.txt
     #   anyio
+    #   cyclonedx-python-lib
     #   mypy
 urllib3==2.8.0
     # via
